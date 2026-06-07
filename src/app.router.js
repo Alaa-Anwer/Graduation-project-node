@@ -13,6 +13,7 @@ const initApp = (app, express) => {
   app.use("/auth", authRouter);
   app.use("/user", userRouter);
   app.use("/contact", contactRouter);
+  app.use("/message", messageRouter);
 
 
 
